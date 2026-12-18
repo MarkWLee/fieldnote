@@ -4,13 +4,35 @@
  */
 window.SITE_ITEMS = [
   {
+    id: "eladgil-ai-10x-2027",
+    title: "Elad Gil 长文：2027 年的 AI 十倍加速（AI 10X acceleration in 2027）",
+    type: "post",
+    topic: "frontier",
+    tags: ["AI前沿", "Agent", "RSI", "网络安全", "趋势预测"],
+    date: "2026-12-18",
+    featured: true,
+    url: "https://x.com/eladgil/status/2133665154470683001",
+    curator: "站长",
+    note: "硅谷顶级投资人 Elad Gil 对 2027 年 AI 格局的 25 节全景预判：从能力指数与普及线性撕出的两大鸿沟、99%/1%/0.0001% 分化、Agent 蜂群、网络安全债务爆发、弱/强 RSI，到垂直 AI 制药、AI 品味与全人类的“时间错位”。附 32 条原始参考外链与全部数据图表。",
+    meta: {
+      author: "@eladgil",
+      platform: "X 长文 · 完整中文译文",
+      quote: "“AI 世界的 99% 活在一两年前，1% 活在今天，0.0001% 已经活在未来。钱有史以来第一次可以直接变成 Token，也就是直接变成劳动力。”"
+    },
+    highlights: [
+      "能力是指数级的、传播与落地是线性的，由此产生巨大的「认知鸿沟」与「落地鸿沟」；切忌为线性公司付指数估值。",
+      "Agent 蜂群与弱 RSI 加速：员工数增长 2.7 倍的同时，Agent 总工时已飙升 500 倍；但安全技术债将使 2027 年成为攻防爆发年。",
+      "创业在 AI 时代要更快放弃；同时“AI 品味（Agent 帮人选工具，如 Supabase vs Neon）”和“垂直 AI 制药 / 科学猜想”正在重塑多个行业。"
+    ]
+  },
+  {
     id: "dankoe-fix-life-in-1-day",
     title: "如何用 1 天重启你的整个人生（DAN KOE 全文译文）",
     type: "post",
     topic: "growth",
     tags: ["个人成长", "身份重塑", "控制论", "深度思考"],
     date: "2026-01-13",
-    featured: true,
+    featured: false,
     url: "https://x.com/thedankoe/status/2010751592346030461",
     curator: "站长",
     note: "在 X 上获得 5.3 亿浏览、148 万收藏的个人成长现象级长文。它不讲鸡汤自律，而是从身份心理学、自我发展 9 阶段与控制论切入，给出一套早/中/晚可照着落地的 1 天深度重启协议。点击直接阅读完整中文译文。",

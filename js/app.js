@@ -443,6 +443,103 @@
       );
     }
 
+    if (kind === "elad-two-gaps") {
+      return (
+        '<svg class="article-diagram-svg" viewBox="0 0 680 236" role="img" aria-label="AI能力指数增长与传播普及线性滞后形成的两大鸿沟">' +
+          '<line x1="60" y1="196" x2="500" y2="196" stroke="var(--line-strong)" stroke-width="1.4"/>' +
+          '<line x1="60" y1="24" x2="60" y2="196" stroke="var(--line-strong)" stroke-width="1.4"/>' +
+          '<text x="26" y="114" text-anchor="middle" font-size="11.5" fill="var(--muted)" transform="rotate(-90 26 114)" ' + baseFont + ">发展水平</text>" +
+          '<text x="280" y="220" text-anchor="middle" font-size="11.5" fill="var(--muted)" ' + baseFont + ">时间 →</text>" +
+          '<path d="M60 196 Q290 186 484 34" fill="none" stroke="var(--accent)" stroke-width="2.5"/>' +
+          '<line x1="60" y1="196" x2="484" y2="112" stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 3"/>' +
+          '<line x1="60" y1="196" x2="484" y2="164" stroke="var(--secondary)" stroke-width="1.8" stroke-dasharray="2 3"/>' +
+          '<text x="476" y="28" text-anchor="end" font-size="12" font-weight="700" fill="var(--accent)" ' + baseFont + ">AI 能力（指数级增长）</text>" +
+          '<text x="476" y="104" text-anchor="end" font-size="11.5" font-weight="600" fill="var(--ink)" ' + baseFont + ">AI 信息传播（线性 · 中速）</text>" +
+          '<text x="476" y="156" text-anchor="end" font-size="11.5" fill="var(--secondary)" ' + baseFont + ">AI 落地普及（线性 · 平缓）</text>" +
+          '<path d="M504 36 H514 V110 H504" fill="none" stroke="var(--accent)" stroke-width="1.5"/>' +
+          '<text x="524" y="70" font-size="12" font-weight="700" fill="var(--accent)" ' + baseFont + ">认知鸿沟</text>" +
+          '<text x="524" y="88" font-size="10.5" fill="var(--muted)" ' + monoFont + ">UNDERSTANDING GAP</text>" +
+          '<path d="M504 114 H514 V164 H504" fill="none" stroke="var(--ink)" stroke-width="1.5"/>' +
+          '<text x="524" y="136" font-size="12" font-weight="700" fill="var(--ink)" ' + baseFont + ">落地鸿沟</text>" +
+          '<text x="524" y="154" font-size="10.5" fill="var(--muted)" ' + monoFont + ">DEPLOYMENT GAP</text>" +
+        "</svg>"
+      );
+    }
+
+    if (kind === "elad-frontier-usage") {
+      return (
+        '<svg class="article-diagram-svg" viewBox="0 0 680 230" role="img" aria-label="前沿用户与中位用户在各任务上的AI消息量倍数差异">' +
+          '<text x="20" y="22" font-size="11.5" font-weight="700" fill="var(--ink)" ' + baseFont + ">95 分位前沿用户 vs 中位用户 · 每人消息量倍数（OpenAI 企业报告）</text>" +
+          '<text x="150" y="56" text-anchor="end" font-size="12" font-weight="700" fill="var(--accent)" ' + baseFont + ">编程（最大差距）</text>" +
+          '<rect x="164" y="42" width="442" height="20" rx="3" fill="var(--accent)"/>' +
+          '<text x="616" y="57" font-size="12.5" font-weight="700" fill="var(--accent)" ' + monoFont + ">17x</text>" +
+
+          '<text x="150" y="88" text-anchor="end" font-size="12" fill="var(--ink)" ' + baseFont + ">写作与沟通</text>" +
+          '<rect x="164" y="74" width="286" height="20" rx="3" fill="var(--ink)" opacity="0.78"/>' +
+          '<text x="460" y="89" font-size="12" font-weight="600" fill="var(--ink)" ' + monoFont + ">11x</text>" +
+
+          '<text x="150" y="120" text-anchor="end" font-size="12" fill="var(--ink)" ' + baseFont + ">分析与计算</text>" +
+          '<rect x="164" y="106" width="260" height="20" rx="3" fill="var(--ink)" opacity="0.68"/>' +
+          '<text x="434" y="121" font-size="12" font-weight="600" fill="var(--ink)" ' + monoFont + ">10x</text>" +
+
+          '<text x="150" y="152" text-anchor="end" font-size="12" fill="var(--secondary)" ' + baseFont + ">操作与流程指南</text>" +
+          '<rect x="164" y="138" width="234" height="20" rx="3" fill="var(--line-strong)"/>' +
+          '<text x="408" y="153" font-size="12" fill="var(--secondary)" ' + monoFont + ">9x</text>" +
+
+          '<text x="150" y="184" text-anchor="end" font-size="12" fill="var(--secondary)" ' + baseFont + ">信息检索收集</text>" +
+          '<rect x="164" y="170" width="234" height="20" rx="3" fill="var(--line-strong)"/>' +
+          '<text x="408" y="185" font-size="12" fill="var(--secondary)" ' + monoFont + ">9x</text>" +
+
+          '<text x="150" y="216" text-anchor="end" font-size="12" fill="var(--secondary)" ' + baseFont + ">创意媒体生成</text>" +
+          '<rect x="164" y="202" width="208" height="20" rx="3" fill="var(--line-strong)"/>' +
+          '<text x="382" y="217" font-size="12" fill="var(--secondary)" ' + monoFont + ">8x</text>" +
+        "</svg>"
+      );
+    }
+
+    if (kind === "elad-cyber-spike") {
+      return (
+        '<svg class="article-diagram-svg" viewBox="0 0 680 212" role="img" aria-label="桥水估算年化网络安全事件飙升曲线">' +
+          '<line x1="70" y1="172" x2="616" y2="172" stroke="var(--line-strong)" stroke-width="1.4"/>' +
+          '<line x1="70" y1="24" x2="70" y2="172" stroke="var(--line-strong)" stroke-width="1.4"/>' +
+          '<text x="58" y="150" text-anchor="end" font-size="11" fill="var(--muted)" ' + monoFont + ">2k</text>" +
+          '<text x="58" y="114" text-anchor="end" font-size="11" fill="var(--muted)" ' + monoFont + ">5k</text>" +
+          '<text x="58" y="42" text-anchor="end" font-size="11" fill="var(--accent)" ' + monoFont + ">10k</text>" +
+          '<text x="90" y="194" text-anchor="middle" font-size="11" fill="var(--muted)" ' + monoFont + ">2017</text>" +
+          '<text x="276" y="194" text-anchor="middle" font-size="11" fill="var(--muted)" ' + monoFont + ">2022</text>" +
+          '<text x="488" y="194" text-anchor="middle" font-size="11" fill="var(--secondary)" ' + monoFont + ">2026.08</text>" +
+          '<text x="596" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="var(--accent)" ' + monoFont + ">2026.11</text>" +
+          '<line x1="488" y1="24" x2="488" y2="172" stroke="var(--line-strong)" stroke-width="1.2" stroke-dasharray="4 4"/>' +
+          '<text x="480" y="40" text-anchor="end" font-size="11" fill="var(--secondary)" ' + baseFont + ">2026.08 开放权重模型发布</text>" +
+          '<path d="M90 150 L210 144 L340 134 L488 118 L544 82 L596 40" fill="none" stroke="var(--accent)" stroke-width="2.6"/>' +
+          '<circle cx="596" cy="40" r="4.5" fill="var(--accent)"/>' +
+          '<text x="584" y="34" text-anchor="end" font-size="12" font-weight="700" fill="var(--accent)" ' + monoFont + ">9,800</text>" +
+        "</svg>"
+      );
+    }
+
+    if (kind === "elad-rsi-hours") {
+      return (
+        '<svg class="article-diagram-svg" viewBox="0 0 680 186" role="img" aria-label="员工数增长与Agent工时增长倍数对比">' +
+          '<text x="20" y="24" font-size="11.5" font-weight="700" fill="var(--ink)" ' + baseFont + ">相对于 2025 年秋基准的增长倍数（弱 RSI 进展指标）</text>" +
+          '<rect x="20" y="44" width="196" height="118" rx="4" fill="var(--inset)" stroke="var(--line-strong)"/>' +
+          '<text x="118" y="86" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)" ' + monoFont + ">2.7×</text>" +
+          '<text x="118" y="116" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)" ' + baseFont + ">人类员工数量</text>" +
+          '<text x="118" y="138" text-anchor="middle" font-size="11" fill="var(--muted)" ' + baseFont + ">线性稳步扩张</text>" +
+
+          '<rect x="242" y="44" width="196" height="118" rx="4" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.3"/>' +
+          '<text x="340" y="86" text-anchor="middle" font-size="30" font-weight="700" fill="var(--accent)" ' + monoFont + ">330×</text>" +
+          '<text x="340" y="116" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)" ' + baseFont + ">10+ Agent 团队工时</text>" +
+          '<text x="340" y="138" text-anchor="middle" font-size="11" fill="var(--secondary)" ' + baseFont + ">多智能体蜂群协作</text>" +
+
+          '<rect x="464" y="44" width="196" height="118" rx="4" fill="var(--accent)" stroke="var(--accent)"/>' +
+          '<text x="562" y="86" text-anchor="middle" font-size="30" font-weight="700" fill="var(--on-accent)" ' + monoFont + ">500×</text>" +
+          '<text x="562" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="var(--on-accent)" ' + baseFont + ">总 Agent 工时</text>" +
+          '<text x="562" y="138" text-anchor="middle" font-size="11" fill="var(--on-accent)" ' + baseFont + ">模型参与构建下一代模型</text>" +
+        "</svg>"
+      );
+    }
+
     if (kind === "dankoe-ego-stages") {
       return (
         '<svg class="article-diagram-svg" viewBox="0 0 680 218" role="img" aria-label="自我发展的9个阶段心智阶梯">' +

@@ -40,6 +40,7 @@ window.SITE_COLLECTIONS = [
     description:
       "三篇含金量极高的工程长文：Addy Osmani 讲清验证体系与回滚率，@beamnxw 给出 15 分钟可落地的 7 文件团队模板，Anthropic 官方指南帮你避开过度复杂的框架陷阱。",
     itemIds: [
+      "eladgil-ai-10x-2027",
       "addy-ambition-agent-bottleneck",
       "beamnxw-astra-dev-team",
       "anthropic-effective-agents-notes"

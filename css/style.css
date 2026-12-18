@@ -1844,7 +1844,10 @@ input:focus-visible {
 .article-toc-aside {
   position: sticky;
   top: calc(var(--header-h-desktop) + 24px);
+  max-height: calc(100vh - var(--header-h-desktop) - 44px);
+  overflow-y: auto;
   padding-left: 22px;
+  padding-right: 4px;
   border-left: 1px solid var(--line);
   display: flex;
   flex-direction: column;
