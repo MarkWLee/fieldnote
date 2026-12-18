@@ -1024,6 +1024,9 @@
       if (b.type === "cover") {
         return (
           '<div class="article-cover">' +
+            (b.image
+              ? '<div class="article-cover-img-wrap"><img class="article-cover-img" src="' + esc(b.image) + '" alt="' + esc(b.title || "文章封面") + '" data-zoom-img="' + esc(b.image) + '" data-zoom-caption="' + esc(b.title || "") + '" /></div>'
+              : "") +
             '<div class="article-cover-kicker">Full Chinese Translation · 完整中文译文</div>' +
             '<div class="article-cover-title">' + esc(b.title) + "</div>" +
             (b.subtitle ? '<p class="article-cover-sub">' + esc(b.subtitle) + "</p>" : "") +
@@ -1077,6 +1080,16 @@
             "</div>" +
             '<pre class="article-code-pre">' + esc(b.text) + "</pre>" +
           "</div>"
+        );
+      }
+      if (b.type === "image") {
+        return (
+          '<figure class="article-figure is-photo">' +
+            '<button type="button" class="article-photo-btn" data-zoom-img="' + esc(b.src) + '" data-zoom-caption="' + esc(b.caption || b.alt || "") + '" aria-label="点击放大查看原图">' +
+              '<img class="article-photo" src="' + esc(b.src) + '" alt="' + esc(b.alt || b.caption || "文章配图") + '" loading="lazy" />' +
+            "</button>" +
+            (b.caption ? '<figcaption class="article-figcaption">' + esc(b.caption) + "（点击可查看大图）</figcaption>" : "") +
+          "</figure>"
         );
       }
       if (b.type === "diagram") {
@@ -1626,6 +1639,27 @@
     renderApp();
   }
 
+  function openLightbox(src, caption) {
+    var overlay = document.getElementById("lightboxOverlay");
+    var img = document.getElementById("lightboxImg");
+    var cap = document.getElementById("lightboxCaption");
+    if (!overlay || !img) return;
+    img.src = src;
+    img.alt = caption || "放大原图";
+    if (cap) cap.textContent = caption || "";
+    overlay.classList.add("is-open");
+    overlay.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    var overlay = document.getElementById("lightboxOverlay");
+    if (!overlay) return;
+    overlay.classList.remove("is-open");
+    overlay.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
   function openItem(itemId) {
     if (!getItemById(itemId)) return;
     if (state.view !== "item") {
@@ -1840,6 +1874,20 @@
         return;
       }
 
+      var zoomTarget = e.target.closest("[data-zoom-img]");
+      if (zoomTarget) {
+        openLightbox(
+          zoomTarget.getAttribute("data-zoom-img"),
+          zoomTarget.getAttribute("data-zoom-caption") || ""
+        );
+        return;
+      }
+
+      if (e.target.closest("#lightboxClose") || e.target.id === "lightboxOverlay" || e.target.id === "lightboxImg") {
+        closeLightbox();
+        return;
+      }
+
       var copyPromptBtn = e.target.closest("[data-copy-prompt]");
       if (copyPromptBtn) {
         var parts = copyPromptBtn.getAttribute("data-copy-prompt").split(":");
@@ -1902,9 +1950,16 @@
       var tagName = document.activeElement ? document.activeElement.tagName.toLowerCase() : "";
       var isTyping = tagName === "input" || tagName === "textarea";
 
-      if (e.key === "Escape" && isTyping) {
-        document.activeElement.blur();
-        return;
+      if (e.key === "Escape") {
+        var lb = document.getElementById("lightboxOverlay");
+        if (lb && lb.classList.contains("is-open")) {
+          closeLightbox();
+          return;
+        }
+        if (isTyping) {
+          document.activeElement.blur();
+          return;
+        }
       }
 
       if (e.key === "/" && !isTyping) {

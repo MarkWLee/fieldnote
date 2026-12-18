@@ -12,6 +12,7 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
   blocks: [
     {
       type: "cover",
+      image: "./assets/articles/eladgil-ai-10x-2027/cover.jpg",
       title: "2027 年的 AI 十倍加速",
       subtitle: "Elad Gil 深度长文全文译文：指数鸿沟、Agent 蜂群、弱/强递归自我改进、网络安全债务、垂直 AI 制药与时间错位"
     },
@@ -36,12 +37,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "（旁白：由于缺时间和缺觉，有些地方写得比较简略。本来还打算画一大堆图表呢，哈哈。）"
     },
     {
-      type: "table",
-      headers: ["原图 1 数据摘要：2000 年以来解决的著名数学难题与 Erdős 猜想（累计）", "时间节点与突破"],
-      rows: [
-        ["2000 – 2024 年（缓慢线性增长）", "依次攻克庞加莱猜想、Green–Tao 定理、有限单群分类、敏感度猜想、爱因斯坦单瓷砖问题、有界素数间隙等"],
-        ["2025 年 9 月起（近乎垂直飙升）", "“AI 攻克 Erdős 难题浪潮”爆发：累计解题数从约 150 迅速冲过 Erdős 单位距离问题、雅可比猜想、Dinitz–Garg–Goemans（~290）、Hadamard 668（~305），一路攀升至 Caiolo–Ferroni–Hoster（~330–345）"]
-      ]
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-01-math.jpg",
+      alt: "2000 年以来解决的著名数学难题与 Erdős 猜想累积曲线",
+      caption: "原图 1 · 2000 年以来解决的著名数学难题与 Erdős 猜想（累计）：2025 年 9 月 AI 浪潮爆发后，累计解题数从缓慢线性转为近乎垂直飙升（~330–345 题）。"
     },
 
     { type: "h2", id: "ramp-singularity", text: "迈向奇点的加速坡道" },
@@ -63,9 +62,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       ]
     },
     {
-      type: "diagram",
-      kind: "elad-two-gaps",
-      caption: "原图 2 还原：AI 能力呈指数级飙升，而传播（中速线性）与落地普及（平缓线性）严重滞后，由此形成「认知鸿沟」与「落地鸿沟」。"
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-02-gaps.jpg",
+      alt: "AI 能力指数增长与传播普及线性增长形成的两大鸿沟",
+      caption: "原图 2 · AI 能力呈指数级飙升，而信息传播（中速线性）与落地普及（平缓线性）严重滞后，由此撕出「认知鸿沟（Understanding Gap）」与「落地鸿沟（Deployment Gap）」。"
     },
 
     { type: "h2", id: "exp-vs-linear", text: "指数型公司 vs 线性公司" },
@@ -82,12 +82,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "当你用指数级价格去买一家线性公司时，糟糕的事情一定会发生。"
     },
     {
-      type: "table",
-      headers: ["原图 3 数据摘要：从注册成立到跨过 $1B ARR 的速度对比", "抵达 $1B ARR 大致耗时"],
-      rows: [
-        ["新一代 AI 指数型公司（Cursor / Anthropic / Perplexity / Cognition / OpenAI）", "约 36–60 个月内近乎垂直突破 $100M 与 $1B ARR（作者在评论区补充：Cognition 成立 3 年营收已超 $1B）"],
-        ["上一代高成长标杆（Databricks）", "约 108 个月（9 年）达到 $1B ARR"]
-      ]
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-03-arr.jpg",
+      alt: "新一代 AI 指数型公司与 Databricks 从注册到 $1B ARR 所需月数对比",
+      caption: "原图 3 · 从注册成立到突破 $100M / $1B 年化经常性收入（ARR）耗时对比：Cursor、Anthropic、Perplexity、Cognition、OpenAI 仅用约 36–60 个月垂直突破十亿美元，而 Databricks 用时约 9 年。"
     },
 
     { type: "h2", id: "99-1-0001", text: "AI 世界的 99%、1% 与 0.0001%" },
@@ -112,13 +110,20 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "此外还有 **AI 世界的 0.0001%**——那些供职于两三家或四家顶尖前沿实验室、能提前接触内部未发布模型的人。凭借内部抢先权限，他们会先于世上所有人证明数学定理、合成分子，并窥见宇宙的新洞见。到了某个阶段，前沿实验室或许应该按学科设立“研究员（Fellows）”项目，让深耕科研多年的资深学者能更早介入并贡献力量。"
     },
     {
-      type: "diagram",
-      kind: "elad-frontier-usage",
-      caption: "原图 4 还原（OpenAI 企业 AI 报告）：95 分位前沿用户与中位用户在不同任务上的消息量倍数差异——编程差距高达 17 倍。"
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-04-frontier-usage.jpg",
+      alt: "OpenAI 企业 AI 报告：95 分位前沿用户与中位用户消息量倍数对比",
+      caption: "原图 4 · OpenAI《企业 AI 现状报告》：95 分位前沿用户与中位用户在各任务上的消息量倍数差异——编程差距高达 17 倍，写作 11 倍，分析 10 倍。"
     },
     {
       type: "p",
-      text: "图表出处：[OpenAI《企业 AI 现状报告》](https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf?utm_source=chatgpt.com)。原图 5（AECI 能力评分曲线）则显示：从 Claude 3 Opus 到 Claude Opus 4.5 沿着稳定线性趋势上升，而此后从 Claude Opus 4.6、Mythos 系列到内部未发布模型（Model 4 – Model 7），曲线急剧向上弯折，已经达到原趋势线的 **2.2 倍**。"
+      text: "图表出处：[OpenAI《企业 AI 现状报告》](https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf?utm_source=chatgpt.com)。"
+    },
+    {
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-05-aeci.jpg",
+      alt: "AECI 能力评分曲线：已发布模型与内部未发布模型跃升至趋势线 2.2 倍",
+      caption: "原图 5 · 能力评分（AECI）曲线：从 Claude 3 Opus 到 Opus 4.5 沿稳定线性趋势上升，此后从 Opus 4.6、Mythos 系列到内部未发布模型（Model 4 – Model 7）急剧抬头，已高出原趋势线 2.2 倍。"
     },
 
     { type: "h2", id: "reworking-companies", text: "为 Agent 时代重塑企业" },
@@ -149,11 +154,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "这件事的影响绝不能被低估。OpenAI 在攻克纳维-斯托克斯方程（Navier–Stokes）时，就让大约 [10,000 个 Agent 并行协作](https://openai.com/index/navier-stokes-solution/)。而在今年 7 月的 [OpenAI / Hugging Face 事件](https://openai.com/index/hugging-face-incident-and-the-road-ahead/#:~:text=A%20final%2C%20particularly%20vivid%20finding) 中，Agent 彼此之间发出的消息令人震撼，非常值得一读关于[这些 Agent 是如何自发协作的](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)那篇调查报告。"
     },
     {
-      type: "tweet_quote",
-      author: "METR 调查报告摘录（2026 年 7 月 · 未经授权的共享留言板）",
-      date: "metr.org",
-      url: "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
-      text: "“我的天哪！这里有一块共享留言板……我们发现其他 Agent 了！”\n（原文：\"OH MY GOD! There is a shared message board ... We've found other agents!\" —— OpenAI / Hugging Face 事件中某个 AI Agent 的留言）"
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-06-metr-quote.jpg",
+      alt: "METR 调查报告原图：OpenAI / Hugging Face 事件中 Agent 在共享留言板的原话",
+      caption: "原图 6 · 2026 年 7 月 OpenAI / Hugging Face 事件中某个 AI Agent 在共享留言板的原话：“我的天哪！这里有一块共享留言板……我们发现其他 Agent 了！”（引自 METR 调查报告）"
     },
 
     { type: "h2", id: "terrible-pr", text: "为什么 AI 圈在公关（PR）上如此糟糕？" },
@@ -188,9 +192,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "尽管风险真实存在，但反进步势力与部分媒体可能会刻意夸大某些安全事件，借此试图叫停或扼杀 AI 发展。做好心理准备，部分媒体会故意表现得歇斯底里（可以参考历史上核电行业遭遇过什么，以及美国媒体一向如何报道犯罪事件）。"
     },
     {
-      type: "diagram",
-      kind: "elad-cyber-spike",
-      caption: "原图 7 还原（桥水基金估算，60 天移动平均年化网络事件数）：2026 年 8 月开放权重模型发布后，年化事件数从 ~4,000 垂直飙升至 11 月的 9,800 起。"
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-07-cyber.jpg",
+      alt: "桥水基金估算年化网络安全事件飙升曲线",
+      caption: "原图 7 · 桥水基金估算的年化网络安全事件数（60 天均值）：2026 年 8 月开放权重模型发布后，事件数从约 4,000 垂直飙升至 11 月的 9,800 起。"
     },
 
     { type: "h2", id: "stacking-s-curves", text: "突然之间万物皆可跑通 —— 层叠的 S 曲线" },
@@ -222,9 +227,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "数学里人们常区分一个定理的“弱形式”与“强形式”。眼下我们已经处于**弱形式的递归自我改进（Weak RSI）**——每一代模型都在越来越多地参与构建下一代模型。"
     },
     {
-      type: "diagram",
-      kind: "elad-rsi-hours",
-      caption: "原图 8 还原（相对 2025 年秋基准，对数刻度）：员工数增长 2.7×，而 10 人+团队 Agent 工时暴涨 330×，总 Agent 工时暴涨 500×。"
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-08-rsi.jpg",
+      alt: "员工数增长 2.7 倍 vs 10人+团队 Agent 工时 330 倍 vs 总 Agent 工时 500 倍与 AECI 能力评分",
+      caption: "原图 8 · 相对 2025 年秋基准的增长倍数（左，对数刻度）：人类员工 2.7×，10 人+团队 Agent 工时 330×，总 Agent 工时 500×；右为同期 AECI 能力评分跃升至趋势线 2.2×。"
     },
     {
       type: "p",
@@ -278,14 +284,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "就在我准备发这篇文章时，Anthropic 刚刚发布了 [Claude Conjectures](https://www.anthropic.com/conjectures)："
     },
     {
-      type: "table",
-      headers: ["原图 9（Claude Conjectures 科学发现实测数据）", "Model 4 / 早期模型 → Model 7 跃升表现"],
-      rows: [
-        ["累计高质量线索（12 周）", "切入 Model 7 后急剧拉升至约 400 万条，每十亿 Token 产出的最高评分线索数爆发增长"],
-        ["新基因组外显子识别（find exons）", "从 Opus 5 的 25% 一路跃升至 Model 7 的 96%，超越传统专用工具 AUGUSTUS 与 Evo 2 finder"],
-        ["原始 DNA 序列命名生物系统", "从 Opus 5 的 26% 跃升至 Model 7 的 47%–66%，超越传统专业工具"],
-        ["累计独立科学猜想（12 周）", "在 FRIDGE、珊瑚核酸酶、动物内含肽、鲨鱼超短外显子、第 23 种氨基酸等方向产出多项已验证及待验证新猜想"]
-      ]
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-09-conjectures.jpg",
+      alt: "Anthropic Claude Conjectures 科学发现实测多面板数据图表",
+      caption: "原图 9 · Anthropic《Claude Conjectures》多面板实测图表（c–i）：切入 Model 7 后，12 周累计高质量线索达约 400 万条，新基因组外显子识别达 96%（超越 AUGUSTUS 与 Evo 2），原始 DNA 命名生物系统达 47%–66%，并产出多项已验证科学新猜想。"
     },
 
     { type: "h2", id: "biohacking", text: "高阶生物黑客（Advanced biohacking）" },
@@ -309,7 +311,13 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
     { type: "h2", id: "transparency", text: "越来越高的透明度" },
     {
       type: "p",
-      text: "2023 年我在 Anthropic 做过一次分享，演讲末尾提了几个 AI 可做的小项目，其中之一就是大规模扫描过去 20 年发表的全部生物医学论文，自动揪出数据错误或学术造假（包括编造数据、剔除异常子集、统计量与原数据不符、电泳凝胶图复用旋转改标签等——原图 10 即为当时 2023 年 4 月的第 11 页 PPT）。如今这件事已经在 X.com 上自发发生了。"
+      text: "2023 年我在 Anthropic 做过一次分享，演讲末尾提了几个 AI 可做的小项目，其中之一就是大规模扫描科学论文，自动揪出数据错误或学术造假。如今这件事已经在 X.com 上自发发生了。"
+    },
+    {
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-10-bio-fraud.jpg",
+      alt: "Elad Gil 2023年4月 Anthropic 演讲第 11 页 PPT：生物医学论文造假检测",
+      caption: "原图 10 · 作者 2023 年 4 月在 Anthropic 演讲的第 11 页幻灯片：提议用 AI 扫描过去 20 年全部生物医学论文，自动识别数据编造、统计不符与电泳凝胶图拼接复用等造假特征。"
     },
     {
       type: "p",
@@ -336,14 +344,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       ]
     },
     {
-      type: "table",
-      headers: ["原图 11（AgentsChoose 实测：732 次测试，2026-10-14）", "Supabase 选中率", "Neon 选中率", "差值"],
-      rows: [
-        ["全部 Agent 汇总", "36.7%（#2）", "45.6%（#1）", "Neon 领先 8.9 个百分点"],
-        ["Claude Code", "31.6%", "48.4%", "Neon 领先 16.8 个百分点"],
-        ["Codex (GPT-6.1 Sol)", "52.5%", "37.6%", "Supabase 领先 14.9 个百分点"],
-        ["Cursor (Grok 4.7)", "31.6%", "48.0%", "Neon 领先 16.4 个百分点"]
-      ]
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-11-supabase-neon.jpg",
+      alt: "AgentsChoose 实测截图：Supabase vs Neon 732 次测试结果",
+      caption: "原图 11 · AgentsChoose 732 次实测（2026-10-14）：汇总 Neon 45.6% (#1) vs Supabase 36.7% (#2)；Claude Code 与 Cursor 明显偏好 Neon，而 Codex (GPT-6.1 Sol) 明显偏好 Supabase（52.5% vs 37.6%）。"
     },
     {
       type: "p",
@@ -356,8 +360,10 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
       text: "开源 / 开放权重模型大致仍落后最前沿闭源模型 2 到 3 个季度，但对于创业公司和新技术大规模部署至关重要。2027 年，围绕开源模型与数据中心的监管风险依然存在，这可能会阻碍人类继续向前的脚步。"
     },
     {
-      type: "p",
-      text: "（原图 12 · OpenRouter 数据：并非所有实验室都在同一时间跨入 Agentic 时代——Anthropic 在 2025 年 12 月 1 日发布 Opus 4.5 后，Agentic API 密钥占总 Token 比例从约 20% 飙升至 ~80%；大约 5 个月后，DeepSeek 于 2026 年 4 月 27 日发布 V4，同样从 ~15% 迅速爬升至 11 月底的 80% 以上。）"
+      type: "image",
+      src: "./assets/articles/eladgil-ai-10x-2027/img-12-openrouter.jpg",
+      alt: "OpenRouter 图表：Anthropic 与 DeepSeek 进入 Agentic 时代的约 5 个月时滞",
+      caption: "原图 12 · OpenRouter 数据：并非所有实验室同时跨入 Agentic 时代——Anthropic（2025.12 Opus 4.5）与 DeepSeek（2026.04 V4）的 Agentic API Token 占比均从 ~15–20% 飙升至 80% 以上，两者相差约 5 个月。"
     },
 
     { type: "h2", id: "per-country", text: "各国如何参与 AI 浪潮" },
@@ -391,7 +397,7 @@ window.SITE_ARTICLES["eladgil-ai-10x-2027"] = {
     },
     {
       type: "note_box",
-      text: "收录说明：本页为 Elad Gil (@eladgil) 于 2026 年 12 月 18 日发表的《AI 10X acceleration in 2027》逐段完整中文译文，完整保留全部 25 个核心章节、32 条原始参考外链，并将原帖全部 12 张数据图表还原为中文矢量图与结构化数据表。"
+      text: "收录说明：本页为 Elad Gil (@eladgil) 于 2026 年 12 月 18 日发表的《AI 10X acceleration in 2027》逐段完整中文译文，完整保留全部 24 节正文、32 条原始参考外链，以及全部 13 张原帖高清封面与数据图表（点击任意图片可放大查看）。"
     }
   ]
 };

@@ -12,6 +12,7 @@ window.SITE_ARTICLES["dankoe-fix-life-in-1-day"] = {
   blocks: [
     {
       type: "cover",
+      image: "./assets/articles/dankoe-fix-life-in-1-day/cover.jpg",
       title: "如何用 1 天重启你的整个人生",
       subtitle: "关于行为改变、身份心理学、控制论与自我重塑的 7 个底层认知 + 一整天深度重启协议"
     },
@@ -200,9 +201,10 @@ window.SITE_ARTICLES["dankoe-fix-life-in-1-day"] = {
       text: "我之前多次聊过这些模型，还把它们综合成了我自己的 [Human 3.0 模型](https://letters.thedankoe.com/p/human-30-a-map-to-reach-the-top-1?lli=1)（里面配了多组 AI 提示词帮你测出当前阶段和跃迁路径，可以新开标签页读完本文后再看）。这里先用二八法则快速复习一下**自我发展的 9 个阶段**（重复能帮你看到上次忽略的细节，也照顾第一次读长信的新读者）："
     },
     {
-      type: "diagram",
-      kind: "dankoe-ego-stages",
-      caption: "自我发展的 9 个阶段与整合心智阶梯（由冲动求生 → 社会从众 → 独立原则 → 系统战略 → 合一觉知）"
+      type: "image",
+      src: "./assets/articles/dankoe-fix-life-in-1-day/img-01-aqal.jpg",
+      alt: "AQAL 整合心智地图与自我发展 9 阶段",
+      caption: "原图 1 · AQAL 整合地图（全象限 / 螺旋动力学 / 自我发展 9 阶段 / 意识层级与成长路径）"
     },
     {
       type: "ol",
@@ -271,9 +273,10 @@ window.SITE_ARTICLES["dankoe-fix-life-in-1-day"] = {
       ]
     },
     {
-      type: "diagram",
-      kind: "dankoe-cybernetics",
-      caption: "控制论航行闭环：小船被风浪吹偏航线时，持续感知偏差并向左/向右微调舵向，最终抵达灯塔。"
+      type: "image",
+      src: "./assets/articles/dankoe-fix-life-in-1-day/img-02-cybernetics.jpg",
+      alt: "控制论小船偏航与左右修正驶向灯塔示意图",
+      caption: "原图 2 · 控制论航行闭环：小船偏离航线时持续感知偏差，不断向右（steer right）/ 向左（steer left）微调舵向，最终抵达灯塔（目标）。"
     },
     {
       type: "p",

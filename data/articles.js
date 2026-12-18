@@ -23,6 +23,7 @@ window.SITE_ARTICLES = {
     blocks: [
       {
         type: "cover",
+        image: "./assets/articles/addy-ambition-agent-bottleneck/cover.jpg",
         title: "你的野心，才是 Agent 的瓶颈",
         subtitle: "2x · 5x · 10x · 100x — 每多一个零，都是一个新瓶颈"
       },
@@ -41,9 +42,10 @@ window.SITE_ARTICLES = {
         text: "直到 1920 年代，工厂才开始普遍围绕电动机来重新建造（每台机器配一台独立电机）、采用单层厂房，并按照实际工作流来规划车间布局。经济史学家 Paul David 在他 1990 年的论文《发电机与计算机》（The Dynamo and the Computer）中，正是用这个例子来解释为什么计算机在很长一段时间里也没能在宏观生产率统计中显现出效果。"
       },
       {
-        type: "diagram",
-        kind: "factory-motor",
-        caption: "1900 年前后：蒸汽机被拆走了，换上了电动机。但主传动轴、皮带和多层厂房依然原封不动。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-01-factory.jpg",
+        alt: "1900 年前后工厂只换电动机不改厂房结构示意图",
+        caption: "原图 1 · 1900 年前后：蒸汽机被拆走了，换上了电动机，但主传动轴、皮带和多层厂房依然原封不动。"
       },
       {
         type: "quote",
@@ -72,9 +74,10 @@ window.SITE_ARTICLES = {
         text: "我们常常因为派发的任务不够有野心，而亲手束缚了自己的 Agent。我们交给 Agent 的任务，就是我们能够发现它能力上限的天花板。如果我们永远只让它做小事，我们就永远不会发现它有能力构建更具野心的功能或完整产品。而只要我们不去试着发现那种能力，它看起来就仿佛根本不存在。"
       },
       {
-        type: "diagram",
-        kind: "task-ceiling",
-        caption: "我们交给 Agent 的任务，就是我们能发现其能力上限的天花板。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-02-ceiling.png",
+        alt: "我们交给 Agent 的任务就是发现其能力上限的天花板",
+        caption: "原图 2 · 我们交给 Agent 的任务，就是我们能发现其能力上限的天花板（“只适合干小活” vs “超级智能版本”）。"
       },
       {
         type: "p",
@@ -99,9 +102,10 @@ window.SITE_ARTICLES = {
         text: "事实上，我们在历史上早就见过这一幕。印刷术发明后短短几十年，印书就变得很便宜；但几乎在同样短的时间里，印制“一本正经的胡说八道”也变得同样便宜。而之后，人类又花了整整一两个世纪，才建立起筛选和验证好书的基础设施（编辑、值得信赖的出版社，最终发展出同行评审的科学出版物）——瓶颈从生产彻底转移到了验证。"
       },
       {
-        type: "diagram",
-        kind: "printing-press",
-        caption: "印刷术出现几十年后，印书就变得廉价。但建立验证它们的体系，又多花了几个世纪。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-03-press.jpg",
+        alt: "印刷术到验证体系的时间线",
+        caption: "原图 3 · 印刷术出现几十年后，印书就变得廉价；但建立验证好书的体系，又多花了几个世纪。"
       },
       {
         type: "p",
@@ -132,9 +136,10 @@ window.SITE_ARTICLES = {
         text: "每当有人问我怎么才能更有野心时，我都会让对方选一个倍数。不是作为一句生产力宣言，而是作为一个问题：如果把这件事做出来的成本便宜 2 倍、5 倍、10 倍或 100 倍，我会怎么做？用倍数思考的妙处在于，它们各自会在完全不同的地方撞上瓶颈。"
       },
       {
-        type: "diagram",
-        kind: "multiplier-ladder",
-        caption: "每一个倍数台阶上，最先断裂的瓶颈各不相同。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-04-ladder.jpg",
+        alt: "2x、5x、10x、100x 每一层最先断裂的瓶颈",
+        caption: "原图 4 · 每一个倍数台阶上最先断裂的瓶颈：2x 卡在工具、5x 卡在流程、10x 卡在验证、100x 卡在决策。"
       },
       {
         type: "p",
@@ -202,9 +207,10 @@ window.SITE_ARTICLES = {
         text: "帝国大厦的建造只花了大约十三个月。事实上，它的钢结构骨架是以每周好几层的速度往上搭的。这并不是因为某种超人般的工程壮举，而是因为整个项目从头到尾就是为速度而设计的：材料被精确排程，在需要的那一刻准时运抵工地；构件提前切割妥当，便于快速组装；各道工序严密协调，让工人彼此不用干等。速度是计划的属性，而不是人的属性。"
       },
       {
-        type: "diagram",
-        kind: "empire-state",
-        caption: "帝国大厦建了大约十三个月。材料总是在需要的那一刻准时运抵工地。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-05-empire-state.png",
+        alt: "帝国大厦建造速度与材料排程示意图",
+        caption: "原图 5 · 帝国大厦建了大约十三个月，钢材总是在需要的那一刻准时运抵工地，每周搭起好几层。"
       },
       {
         type: "p",
@@ -225,9 +231,10 @@ window.SITE_ARTICLES = {
         text: "与其再问“接下来我们挑哪三个做？”，不如问一个更有野心的问题：“要想在一个月内把 Backlog 排名前五十的项目全发上线，会需要什么？”只要你认真思考这个问题，马上就会看到挡在下个月这五十件事面前的真正障碍：五十次代码评审、含糊不清的需求规格（比如“优化新手引导”）、彼此冲突的需求、以及消化不了五十次改动的客户——这其中没有一条是“把代码写出来”。"
       },
       {
-        type: "diagram",
-        kind: "backlog-matrix",
-        caption: "按风险高低和验证难易程度，对 Backlog 进行分类。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-06-backlog-matrix.png",
+        alt: "按风险高低和验证难易划分 Backlog 的四象限",
+        caption: "原图 6 · 按风险高低与验证难易程度，把 Backlog 分成“批量推进 / 小范围观察 / 审查证据 / 投入人类时间”四个象限。"
       },
       {
         type: "p",
@@ -274,9 +281,10 @@ window.SITE_ARTICLES = {
         ]
       },
       {
-        type: "diagram",
-        kind: "experiment-funnel",
-        caption: "绝大多数想法都会在漏斗顶部——内部试用和五人用户测试阶段——就被淘汰掉。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-07-funnel.png",
+        alt: "10 个原型到 1 个 A/B 测试的实验漏斗",
+        caption: "原图 7 · 实验漏斗（10 个真实原型 → 内部试用剩 5 个 → 小样本 2–3 个 → 正式 A/B 测试 1 个）：绝大多数想法都在顶部被淘汰。"
       },
       {
         type: "p",
@@ -324,9 +332,10 @@ window.SITE_ARTICLES = {
         text: "英特尔正是这样转型成为了一家微处理器公司。这就是 100x 级别的问题：如果一支全新团队今天进入你的市场，他们会造什么？不是再多加一个功能，而是如果今天从头开始，会造出一个怎样的新产品？"
       },
       {
-        type: "diagram",
-        kind: "walk-out-in",
-        caption: "走出房间，再走回来，然后问自己：一支全新团队会造出什么？"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-08-walk-out.png",
+        alt: "走出房间再走回来：100x 灵魂拷问",
+        caption: "原图 8 · 走出房间，再走回来，然后问自己：一支全新团队今天会造出什么？"
       },
       {
         type: "p",
@@ -362,9 +371,10 @@ window.SITE_ARTICLES = {
         text: "精益制造里有一个绝妙的词来形容第二行，叫“库存（inventory）”——那些已经做好、却还没有交付出去的东西。把它们堆在那里动弹不得，直到过期作废，绝对不是什么好事。许多走上这条路的团队很快就会发现，自己其实正在经营一座仓库。"
       },
       {
-        type: "diagram",
-        kind: "inventory-box",
-        caption: "已经做完、但尚未交付给用户的工作，就是库存。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-09-inventory.png",
+        alt: "已做完但未发布的工作就是库存",
+        caption: "原图 9 · 已经做完、但尚未交付给用户的工作，就是积压库存（Inventory）。"
       },
       {
         type: "p",
@@ -395,9 +405,10 @@ window.SITE_ARTICLES = {
         text: "回滚率（Revert rate）就是你的“垃圾浓度表（slop meter）”，第一时间盯住它。"
       },
       {
-        type: "diagram",
-        kind: "revert-rate-chart",
-        caption: "一次只加一个零，并紧盯回滚率变化。"
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-10-revert-rate.jpg",
+        alt: "2x 到 100x 不同倍数下的回滚率变化曲线",
+        caption: "原图 10 · 一次只加一个零，并紧盯回滚率（Revert Rate）：跳过验证检查会让回滚率陡增，补齐验证则保持平稳。"
       },
       {
         type: "p",
@@ -458,8 +469,14 @@ window.SITE_ARTICLES = {
         text: "我也知道，我是站在一家 AI 实验室的视角写下这篇文章的，而大多数人都得精打细算自己的 Token 预算。我并不是建议你去疯狂烧掉这些预算。只要从你现有的计划里挑出一个最有野心、最能让你看清 Agent 真正实力的任务，就从那一个开始。"
       },
       {
+        type: "image",
+        src: "./assets/articles/addy-ambition-agent-bottleneck/img-11-human-badge.png",
+        alt: "Pangram 纯人类撰写检测徽章（Human 99% / AI 1%）",
+        caption: "原图 11 · 原文末尾附带的 Pangram 检测徽章：纯人类撰写（Human 99% / AI 1%）。"
+      },
+      {
         type: "note_box",
-        text: "原文附注：作者文末标注 Pangram 检测为“纯人类撰写（Human 99% / AI 1%）”。本页为原文逐段完整中文译文，保留全部 10 幅概念示意图、6 张结构化表格与原版提示词。"
+        text: "收录说明：本页为 Addy Osmani《Your Ambition is your Agent's Bottleneck.》逐段完整中文译文，完整保留全部 12 张作者原版封面、手绘概念图与徽章，以及全部 6 张中文化结构表格与中英双版提示词（点击任意图片可放大查看）。"
       }
     ]
   },
@@ -473,6 +490,7 @@ window.SITE_ARTICLES = {
     blocks: [
       {
         type: "cover",
+        image: "./assets/articles/beamnxw-astra-dev-team/cover.jpg",
         title: "GPT-6.3 Astra Agent 工程实战：搭建你自己的 AI 研发团队（完整教程）",
         subtitle: "9 步实战指南 · 7 文件团队架构 · 4 角色分工 · 3 车道配额路由 · 24 小时 Persistent 过夜冲刺"
       },
@@ -695,9 +713,10 @@ window.SITE_ARTICLES = {
         text: "把规划、写代码、UI 视觉审查和最终 QA 验收全塞进一段巨型提示词里，会把多小时长跑拖得很慢。用 Codex Skills 和 `/subagents` 把仓库拆成 **4 个职责聚焦的角色**："
       },
       {
-        type: "diagram",
-        kind: "astra-fig1-arch",
-        caption: "图 01：系统架构与路由 — 4 角色 AI 研发团队 + 3 车道配额路由（Step 02 与 Step 04 蓝图）"
+        type: "image",
+        src: "./assets/articles/beamnxw-astra-dev-team/fig-01-arch.jpg",
+        alt: "Figure 01：4 角色 AI 研发团队 + 3 车道配额路由架构图",
+        caption: "原图 01 · 系统架构与路由：3 车道配额路由（gpt-6.2-sol / gpt-6.3-astra medium / Persistent ∞ 24h）+ 4 角色 AI 研发团队（Architect → Builder → UI Reviewer → QA Verifier）"
       },
       {
         type: "p",
@@ -709,9 +728,10 @@ window.SITE_ARTICLES = {
         text: "your-project/\n  AGENTS.md\n  DONE.md\n  PROGRESS.md\n  .agents/\n    skills/\n      architect/SKILL.md\n      builder/SKILL.md\n      ui-reviewer/SKILL.md\n      qa-verifier/SKILL.md"
       },
       {
-        type: "diagram",
-        kind: "astra-fig2-blueprint",
-        caption: "图 02：仓库蓝图与 Codex 优先级 — 7 文件团队目录 + 自上而下合并规则 + OpenAI 3 条核心规则"
+        type: "image",
+        src: "./assets/articles/beamnxw-astra-dev-team/fig-02-blueprint.jpg",
+        alt: "Figure 02：7 文件团队目录结构 + Codex 合并优先级 + OpenAI 3 条核心规则",
+        caption: "原图 02 · 仓库蓝图与 Codex 优先级：7 文件团队目录结构 + 自上而下合并规则（上限 32 KiB）+ OpenAI 3 条核心 Codex 系统规则"
       },
       {
         type: "p",
@@ -838,9 +858,10 @@ window.SITE_ARTICLES = {
         text: "遵循 OpenAI [长时运行文档（Long-Running Work docs）](https://learn.chatgpt.com/docs/long-running-work) 中的这 4 条铁律，确保你第二天一觉醒来收到的是能直接用的成品代码："
       },
       {
-        type: "diagram",
-        kind: "astra-fig3-persistent",
-        caption: "图 03：24 小时过夜 Persistent (∞) 执行闭环与 4 条过夜护栏（Step 07 与 Step 09 工作流）"
+        type: "image",
+        src: "./assets/articles/beamnxw-astra-dev-team/fig-03-persistent.jpg",
+        alt: "Figure 03：24 小时 Persistent (∞) 过夜冲刺闭环图",
+        caption: "原图 03 · 24 小时过夜 Persistent (∞) 执行闭环、4 条过夜护栏与 Responses API 避坑速查"
       },
       {
         type: "ol",
@@ -921,8 +942,14 @@ window.SITE_ARTICLES = {
         text: "收藏这篇指南，让所有模板和提示词触手可及；或者直接把这篇文章链接粘进 Codex，今晚就帮你把仓库配好。"
       },
       {
+        type: "image",
+        src: "./assets/articles/beamnxw-astra-dev-team/banner-end.png",
+        alt: "beamnxw 文末插画：overthinker in AI space",
+        caption: "原帖文末作者插画 · beamnxw — overthinker in AI space"
+      },
+      {
         type: "note_box",
-        text: "作者原帖渠道：YouTube（[youtube.com/@beamnxw](https://www.youtube.com/@beamnxw)） · Substack（[substack.com/@beamnxw](https://substack.com/@beamnxw)） · X（`@beamnxw`）。本页为原文逐段完整中文译文，保留全部 9 步实战内容、3 张中文架构蓝图、全部 14 条引用推文、所有可直接复制的命令/代码/SKILL 模板与原始官方文档外链。"
+        text: "作者原帖渠道：YouTube（[youtube.com/@beamnxw](https://www.youtube.com/@beamnxw)） · Substack（[substack.com/@beamnxw](https://substack.com/@beamnxw)） · X（`@beamnxw`）。本页为原文逐段完整中文译文，保留全部 9 步实战内容、全部 5 张原帖高清封面/架构蓝图/文末插画、14 条引用推文与所有可一键复制的模板。"
       }
     ]
   }
