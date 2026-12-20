@@ -4,13 +4,101 @@
  */
 window.SITE_ITEMS = [
   {
+    id: "dravenip-make-money-ai-2027",
+    title: "2027 年普通人怎么用 AI 赚钱：跳过万亿估值与卖课截图，先拿下 8 个客户和第一个 1 万美元",
+    type: "post",
+    topic: "growth",
+    tags: ["AI商业", "个人成长", "一人公司", "落地变现", "2027趋势"],
+    date: "2026-12-19",
+    featured: true,
+    url: "https://x.com/dravenip/status/2134307388383453326",
+    curator: "站长",
+    note: "呼应 Elad Gil 鸿沟论的 195 万浏览爆文：用 Andon Labs 15 家 AI 自治公司全军覆没、高盛 76% vs 14% 调研与 Anthropic 14% 验货实验说明白一件事——造东西已经廉价，信任、无聊刚需、本地关系与亲自把关才是 2027 年普通人赚第一个 $10,000 的真护城河。附全部 8 张原图与可复制起步提示词。",
+    meta: {
+      author: "@dravenip",
+      platform: "X 长文 · 完整中文译文",
+      quote: "“把东西造出来已经变得极其便宜；但让一个人相信你，成本和过去一模一样。你不需要成千上万的粉丝，你只需要八个人。”"
+    },
+    highlights: [
+      "Andon Labs 实验让 15 个 AI 自主拿 $1,000 创业全部亏钱——能建站写广告却没有信任；高盛调研 76% 中小企业已用 AI 但仅 14% 跑进核心业务。",
+      "越无聊越赚钱：给出牙科、房产、包工头、餐厅、网店、教培、会计 7 个 30 分钟免费样稿切入点，以及 8 个客户凑出 $10,050 的清晰算术题。",
+      "附 4 步诊断流程图（发 50 条没回就换痛点，别改 Logo）与一段可直接复制让 AI 帮你筛出 3 个无聊生意的启动提示词。"
+    ]
+  },
+  {
+    id: "trq212-claude5-context-engineering",
+    title: "Claude 5 时代上下文工程新法则：为什么 Anthropic 删掉了 80% 的系统提示词",
+    type: "post",
+    topic: "tools",
+    tags: ["Skill", "CLAUDE.md", "Context", "Claude Code", "工作流"],
+    date: "2026-07-25",
+    featured: false,
+    url: "https://x.com/trq212/status/2080710971228918066",
+    curator: "站长",
+    note: "Anthropic Claude Code 团队成员 Thariq 获 499 万浏览的一线实操总结：拆解“过去 vs 现在”6 大上下文工程范式转变——给判断权代替死规矩、做好工具接口代替塞示例、用渐进披露拆分 CLAUDE.md 与 Skills，并附上 5 张官方原图。",
+    meta: {
+      author: "@trq212",
+      platform: "X 长文 · 完整中文译文",
+      quote: "“针对 Opus 5 和 Fable 5，我们直接删掉了 Claude Code 超过 80% 的系统提示词，评测分数毫无损失——别再把 CLAUDE.md 和 Skills 写成互相打架的百科全书。”"
+    },
+    highlights: [
+      "6 大范式转变：给规则 → 给判断权；堆示例 → 设计清晰接口；全塞开头 → 渐进披露；重复叮嘱 → 精简工具描述；手记备忘 → 自动记忆；简版规格 → HTML/代码/Rubric 富参考。",
+      "CLAUDE.md 保持极简，只写代码库里的隐蔽坑点（gotchas）；长 Skill 按文件树拆分按需加载。",
+      "直接附带官方 6 层上下文堆栈图与 claude doctor (/doctor) 瘦身指引。"
+    ]
+  },
+  {
+    id: "georgemack-why-time-speeds-up",
+    title: "为什么越长大，时间过得越快（以及如何对抗“亨利之镜”）",
+    type: "post",
+    topic: "growth",
+    tags: ["个人成长", "时间感知", "高行动力", "深度思考"],
+    date: "2026-02-28",
+    featured: false,
+    url: "https://x.com/george__mack/status/2027481677836976414",
+    curator: "站长",
+    note: "《High Agency》作者 George Mack 的动人随笔：从失去新记忆能力的亨利·莫莱森与雅内定律讲起，把时间拆成时钟时间、体验时间与记忆时间，给出让人活出“300 年厚度”的三条法则——寻找新鲜感、为好故事优化、惊叹于“一期一会”的微小细节。",
+    meta: {
+      author: "@george__mack",
+      platform: "X 长文 · 完整中文译文",
+      quote: "“如果你开启自动驾驶度过余生，你可能活到 80 岁，却感觉 30 岁就结束了；如果你对人生行使主动权，你同样活到 80 岁，却会觉得活了整整 300 年。”"
+    },
+    highlights: [
+      "亨利之镜：去年 365 天里普通人只记得 10–20 天，95% 以上的日子因为机械重复被大脑丢弃。",
+      "每 14 天刻意创造一个与众不同的“记忆锚点日”，并在关键选择前问自己：“哪一个决定能成就一个更精彩的故事？”",
+      "在日常重复里练习“一期一会”——透过 85 岁自己的眼睛回望此刻的微小细节。"
+    ]
+  },
+  {
+    id: "gatsby-motion-engineering",
+    title: "动态影像工程：别再靠提示词赌视频，开始用工程方法验证它（12 张架构图）",
+    type: "post",
+    topic: "video",
+    tags: ["AI视频", "AI工程", "动效设计", "Eval", "工作流"],
+    date: "2026-10-23",
+    featured: false,
+    url: "https://x.com/0xg4tsby/status/2113326419535409623",
+    curator: "站长",
+    note: "极其硬核的代码渲染 AI 视频工程体系指南：用 12 张清晰架构图把“写一条提示词碰运气”升级为工业级制片厂——facts/tokens 分离、纯函数确定性渲染、6 级证据阶梯、8 台测量仪表、变异测试、黄金帧防回归与 G1–G6 门禁状态机。",
+    meta: {
+      author: "@0xg4tsby",
+      platform: "X 长文 · 完整中文译文",
+      quote: "“一条提示词出片展示的是模型能做什么，一套工程系统展示的才是你能保证什么。第一版渲染只证明代码能跑通，证据才证明这部片子真正成立。”"
+    },
+    highlights: [
+      "把短片拆成 Spec（归人）、Composition（归模型只读不写 Spec）、Evidence（归自动化仪表）三个独立对象，杜绝模型伪造假 UI。",
+      "引入软件工程级别的变异测试（故意埋 5 个缺陷检验审查流程）与黄金帧防回归机制，让第 10 轮修改比第 3 轮更稳更快。",
+      "附完整 motion-studio/ 磁盘目录与可直接复制给 Opus 5.5 跑通五阶段门禁的完整总提示词。"
+    ]
+  },
+  {
     id: "eladgil-ai-10x-2027",
     title: "Elad Gil 长文：2027 年的 AI 十倍加速（AI 10X acceleration in 2027）",
     type: "post",
     topic: "frontier",
     tags: ["AI前沿", "Agent", "RSI", "网络安全", "趋势预测"],
     date: "2026-12-18",
-    featured: true,
+    featured: false,
     url: "https://x.com/eladgil/status/2133665154470683001",
     curator: "站长",
     note: "硅谷顶级投资人 Elad Gil 对 2027 年 AI 格局的 25 节全景预判：从能力指数与普及线性撕出的两大鸿沟、99%/1%/0.0001% 分化、Agent 蜂群、网络安全债务爆发、弱/强 RSI，到垂直 AI 制药、AI 品味与全人类的“时间错位”。附 32 条原始参考外链与全部数据图表。",
